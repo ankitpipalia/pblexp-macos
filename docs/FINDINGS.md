@@ -1,8 +1,15 @@
 # Findings — evidence and current limits
 
-Status date: 2026-11-10. Target: owned Realme X RMX1901 (SDM710), C.01,
-bootloader locked. The implementation review and corrections used offline
-checks only: no hardware discovery, USB probes, or storage commands.
+Status date: 2026-11-10; downstream update 2026-12-09. Target: owned Realme X
+RMX1901 (SDM710), C.01, bootloader locked. The implementation review and
+corrections used offline checks only: no hardware discovery, USB probes, or
+storage commands.
+
+> **2026-12-09 downstream update:** the later boot-chain work corrected the
+> PBL loader-verifier analysis and the headless unlock site. The host
+> transport and programmer-auth findings on this page are unchanged; see
+> [RMX1901-BOOTCHAIN-UPDATE-2026-12-09.md](RMX1901-BOOTCHAIN-UPDATE-2026-12-09.md)
+> for the delta. The bootloader remains locked.
 
 ## Current port
 

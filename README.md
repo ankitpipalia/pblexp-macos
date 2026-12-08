@@ -20,6 +20,14 @@ the next-layer authorization analysis, and
 [docs/EVIDENCE.md](docs/EVIDENCE.md) for hashes, experiment IDs and the
 oracle packet.
 
+**Latest downstream update (2026-12-09):** the research record corrected the
+PBL loader-verifier analysis and re-sited the headless unlock write before the
+Keymaster milestone. The host transport and programmer-auth work here are
+unchanged; the full write-up is in
+[docs/RMX1901-BOOTCHAIN-UPDATE-2026-12-09.md](docs/RMX1901-BOOTCHAIN-UPDATE-2026-12-09.md)
+and the [research repository doc 23](https://github.com/ankitpipalia/rmx1901-research/blob/main/docs/23-boot-chain-loader-and-unlock-update.md).
+The bootloader remains locked; the corrected chain is not device-tested.
+
 ### Working / not working (2026-11-11)
 
 | Area | Status |
